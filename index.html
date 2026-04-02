@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso ao Sistema</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+</div>
+
+<div class="container">
+    <div class="form-container">
+        <div class="tabs">
+            <button id="tab-login" class="tab-btn active" onclick="switchTab('login')">Login</button>
+            <button id="tab-signup" class="tab-btn" onclick="switchTab('signup')">Cadastrar</button>
+        </div>
+
+        <form id="login-form" class="auth-form active">
+   <form id="login-form" class="auth-form active">
+    <h2>Bem-vindo de volta</h2>
+
+    <div class="input-group">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" id="login-email" placeholder="E-mail" required>
+    </div>
+
+    <div class="input-group">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" id="login-senha" placeholder="Senha" required>
+    </div>
+
+    <button type="submit" class="btn-primary">Entrar</button>
+</form>
+
+      <form id="signup-form" class="auth-form">
+    <h2>Criar nova conta</h2>
+
+    <div class="input-group">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="cadastro-nome" placeholder="Nome completo" required>
+    </div>
+
+    <div class="input-group">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" id="cadastro-email" placeholder="E-mail" required>
+    </div>
+
+    <div class="input-group">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" id="cadastro-senha" placeholder="Crie uma senha" required>
+    </div>
+
+    <button type="submit" class="btn-secondary">Cadastrar</button>
+</form>
+        <div id="mensagem"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
